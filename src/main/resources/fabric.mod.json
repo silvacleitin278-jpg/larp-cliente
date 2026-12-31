@@ -1,3 +1,14 @@
-{"schemaVersion":1,"id":"larp","version":"0.1.0","name":"Larp Client","icon":"assets/larp/icon.png",
-"environment":"client","entrypoints":{"client":["larp.Larp"]},"mixins":["larp.mixins.json"],
-"depends":{"minecraft":"1.21.1","fabric-api":"*","java":">=21"}}
+{
+  "schemaVersion": 1,
+  "id": "larp",
+  "version": "0.1.0",
+  "name": "Larp Client",
+  "icon": "assets/larp/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["larp.Larp"] },
+  "mixins": ["larp.mixins.json"],
+  "depends": {
+    "minecraft": "1.21.4",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
