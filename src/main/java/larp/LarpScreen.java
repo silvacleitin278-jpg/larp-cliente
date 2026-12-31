@@ -17,8 +17,7 @@ abstract class LarpScreen extends Screen {
         hits.add(new Hit(x, y, w, h, action));
     }
     void wolf(DrawContext ctx, int x, int y, int size) {
-  ctx.drawTexture(RenderLayer::getGuiTextured, Identifier.of("larp", "textures/wolf.png"), x, y, 0f, 0f, size, size, size, size);
-    }
+ctx.drawTexture(RenderLayer::getGuiTextured, Identifier.of("larp", "textures/wolf.png"), x, y, 0f, 0f, size, size, size, size);
     @Override public void render(DrawContext ctx, int mx, int my, float delta) {
         hits.clear();
         super.render(ctx, mx, my, delta);
