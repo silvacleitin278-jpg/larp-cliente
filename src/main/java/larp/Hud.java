@@ -40,7 +40,7 @@ public class Hud {
                         var stack = mc.player.getInventory().getArmorStack(s);
                         int ix = x + (3 - s) * 18;
                         ctx.drawItem(stack, ix, y);
-                        ctx.drawItemInSlot(mc.textRenderer, stack, ix, y);
+ctx.drawStackOverlay(mc.textRenderer, stack, ix, y);
                     }
                 }
                 case "Potion HUD" -> {
